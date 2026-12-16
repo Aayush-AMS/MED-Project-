@@ -15,6 +15,58 @@ Med4Saver is a responsive, browser-based prototype for tracking medicine stock a
 - **Dark mode:** Switch between light and dark themes.
 - **Browser storage:** Medicine changes and the profile name are saved in the current browser using local storage.
 
+## Application screenshots
+
+The screenshots below show the main screens and example interactions. The displayed medicines and account are demo data.
+
+### Login page
+
+![MediCare login page](Images/Login%20Page.png)
+
+The login screen introduces the MediCare medicine reminder and provides the demo credentials. Users can enter an email and password or open the signup screen.
+
+### Light mode dashboard
+
+![MediCare dashboard in light mode](Images/Light%20mode%20Dashboard.png)
+
+The dashboard summarizes the number of medicines, low-stock items, medicines nearing expiry, and expired medicines. It also shows recent medicine details, the navigation menu, notification control, and theme toggle.
+
+### Dark mode dashboard
+
+![MediCare dashboard in dark mode](Images/Dark%20Mode%20Dashboard.png)
+
+This screenshot shows the same dashboard in dark mode, including the medicine summary cards and recent medicine panel against the dark color theme.
+
+### Medicine list
+
+![Medicine list with stock and expiry information](Images/Medicine%20List%20Page.png)
+
+Each medicine card displays its dosage, scheduled times, remaining quantity, expiry date, and status. The list provides controls to take a dose, edit a record, or delete it.
+
+### Add medicine form
+
+![Add medicine form](Images/Add%20Medicine%20Page%20.png)
+
+The form collects a medicine name, dosage, quantity, expiry date, and one or more daily timing options: morning, afternoon, evening, or night.
+
+### Notification history
+
+![Notification panel showing unread medicine alerts](Images/Notifications%20History.png)
+
+The notification panel groups alerts into unread and read tabs. Sample alerts cover an upcoming expiry, low stock, and an expired medicine; unread alerts can be marked as read.
+
+### Dose confirmation
+
+![Dashboard with a dose confirmation message](Images/Medicine%20Taken%20Notification.png)
+
+This example shows the confirmation toast after recording a dose. The message includes the medicine's updated remaining quantity, which is reflected in its cards.
+
+### Profile page
+
+![MediCare profile page](Images/Profile%20Page.png)
+
+The profile screen shows the demo user's account details, display-name field, password fields, and medicine statistics. In this prototype, the display name can be updated; password changes are not connected to a backend.
+
 ## Run locally
 
 The app loads its JavaScript modules and HTML partials over HTTP. Opening `index.html` directly with a `file://` URL will prevent those files from loading.
@@ -42,6 +94,7 @@ The signup screen is a UI demo; it does not create a real account.
 
 ```text
 Med4Saver/
+|-- Images/                   # UI screenshots used in this README
 |-- index.html                 # GitHub Pages entry point
 |-- abc.html                   # Redirect for the original page URL
 |-- assets/
@@ -81,3 +134,5 @@ This is a static site. Publish the repository root with GitHub Pages; the relati
 ## Current scope
 
 This repository contains a front-end prototype, not a production medicine-management service. Login is limited to the demo credentials above. Medicine and profile data stay in local storage on the current browser and do not sync to a server. Scheduled reminders, Google sign-in, database storage, and password changes are not connected. Use sample data only; do not rely on this prototype for treatment decisions or real medication reminders.
+
+![]
