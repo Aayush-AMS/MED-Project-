@@ -2,6 +2,7 @@ import { setupAuth, showLoginPage } from './auth.js';
 import { setupNavigation } from './navigation.js';
 import { setupNotifications } from './notifications.js';
 import { setupMedicineForm } from './medicines.js';
+import { setupProfile } from './profile.js';
 
 const projectRoot = new URL('../../', import.meta.url);
 
@@ -37,6 +38,7 @@ async function mountApplication() {
     setupNavigation();
     setupNotifications();
     setupMedicineForm();
+    setupProfile();
 }
 
 mountApplication().catch((error) => {
