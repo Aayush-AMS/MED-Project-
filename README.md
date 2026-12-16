@@ -134,5 +134,3 @@ This is a static site. Publish the repository root with GitHub Pages; the relati
 ## Current scope
 
 This repository contains a front-end prototype, not a production medicine-management service. Login is limited to the demo credentials above. Medicine and profile data stay in local storage on the current browser and do not sync to a server. Scheduled reminders, Google sign-in, database storage, and password changes are not connected. Use sample data only; do not rely on this prototype for treatment decisions or real medication reminders.
-
-![]
