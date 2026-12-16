@@ -1,0 +1,103 @@
+                <!-- Dashboard Page -->
+                <div id="dashboard-page" class="page-content fade-in">
+                    <!-- Quick Stats -->
+                    <div class="grid md:grid-cols-4 gap-6 mb-8">
+                        <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-blue-100 p-3 rounded-full">
+                                    <i class="fas fa-pills text-blue-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Total Medicines</p>
+                                    <p class="text-2xl font-bold text-gray-800" id="total-medicines">8</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-orange-100 p-3 rounded-full">
+                                    <i class="fas fa-box text-orange-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Low Stock</p>
+                                    <p class="text-2xl font-bold text-gray-800" id="low-stock">2</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-yellow-100 p-3 rounded-full">
+                                    <i class="fas fa-exclamation-triangle text-yellow-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Expiring Soon</p>
+                                    <p class="text-2xl font-bold text-gray-800" id="expiring-soon">3</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-red-100 p-3 rounded-full">
+                                    <i class="fas fa-times-circle text-red-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-600">Expired</p>
+                                    <p class="text-2xl font-bold text-gray-800" id="expired">1</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Medicines -->
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-6">Recent Medicines</h3>
+                        <div class="grid gap-4" id="recent-medicines">
+                            <!-- Sample medicine cards -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-blue-500 to-teal-500 p-2 rounded-lg">
+                                                <i class="fas fa-pills text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Aspirin</h4>
+                                        </div>
+                                        
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>500mg</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Morning, Evening</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span>15 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Dec 25, 2024</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-medium">🟡 Expiring Soon</span>
+                                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-xs">5 days left</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>

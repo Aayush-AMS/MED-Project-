@@ -1,0 +1,88 @@
+                <!-- Add Medicine Page -->
+                <div id="add-medicine-page" class="page-content hidden">
+                    <div class="max-w-2xl mx-auto">
+                        <div class="bg-white rounded-xl shadow-lg p-8">
+                            <div class="flex items-center space-x-3 mb-6">
+                                <div class="bg-blue-100 p-3 rounded-full">
+                                    <i class="fas fa-plus text-blue-600"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-800">Add New Medicine</h3>
+                            </div>
+
+                            <form id="medicine-form" class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                                            <i class="fas fa-pills mr-2 text-blue-500"></i>Medicine Name
+                                        </label>
+                                        <input type="text" id="medicine-name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Enter medicine name" required>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                                            <i class="fas fa-prescription-bottle mr-2 text-teal-500"></i>Dosage
+                                        </label>
+                                        <input type="text" id="medicine-dosage" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="e.g., 500mg, 2 tablets" required>
+                                    </div>
+                                </div>
+
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                                            <i class="fas fa-sort-numeric-up mr-2 text-green-500"></i>Quantity
+                                        </label>
+                                        <input type="number" id="medicine-quantity" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Enter quantity" min="1" required>
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                                            <i class="fas fa-calendar-alt mr-2 text-red-500"></i>Expiry Date
+                                        </label>
+                                        <input type="date" id="medicine-expiry" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" required>
+                                    </div>
+                                </div>
+
+                                <!-- Multiple Timing Selection -->
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-4">
+                                        <i class="fas fa-clock mr-2 text-purple-500"></i>Timing (Select multiple shifts)
+                                    </label>
+                                    <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                                        <div>
+                                            <input type="checkbox" id="timing-morning" name="timing" value="Morning" class="timing-checkbox">
+                                            <label for="timing-morning" class="timing-label">
+                                                <i class="fas fa-sun mr-2 text-yellow-500"></i>Morning
+                                            </label>
+                                        </div>
+                                        <div>
+                                            <input type="checkbox" id="timing-afternoon" name="timing" value="Afternoon" class="timing-checkbox">
+                                            <label for="timing-afternoon" class="timing-label">
+                                                <i class="fas fa-sun mr-2 text-orange-500"></i>Afternoon
+                                            </label>
+                                        </div>
+                                        <div>
+                                            <input type="checkbox" id="timing-evening" name="timing" value="Evening" class="timing-checkbox">
+                                            <label for="timing-evening" class="timing-label">
+                                                <i class="fas fa-cloud-sun mr-2 text-orange-600"></i>Evening
+                                            </label>
+                                        </div>
+                                        <div>
+                                            <input type="checkbox" id="timing-night" name="timing" value="Night" class="timing-checkbox">
+                                            <label for="timing-night" class="timing-label">
+                                                <i class="fas fa-moon mr-2 text-blue-600"></i>Night
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <p class="text-xs text-gray-500 mt-2">
+                                        <i class="fas fa-info-circle mr-1"></i>
+                                        Select one or more timing options for when to take this medicine
+                                    </p>
+                                </div>
+
+                                <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-teal-500 text-white py-3 px-6 rounded-lg hover:from-blue-600 hover:to-teal-600 transition-all transform hover:scale-105 font-medium">
+                                    <i class="fas fa-plus mr-2"></i>Add Medicine
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>

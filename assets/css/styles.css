@@ -1,0 +1,162 @@
+body { font-family: 'Inter', sans-serif; }
+        .fade-notification { opacity: 0.5; transition: opacity 0.3s ease; }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .notification-enter { animation: slideInRight 0.3s ease-out; }
+        @keyframes slideInRight { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        .pulse-icon { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
+        .slide-in { animation: slideIn 0.5s ease-out; }
+        @keyframes slideIn { from { transform: translateX(-100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        .fade-in { animation: fadeIn 0.3s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        
+
+        
+        /* Dark mode toggle */
+        .dark-mode-toggle {
+            position: relative;
+            width: 60px;
+            height: 30px;
+            background: #e5e7eb;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .dark-mode-toggle.active {
+            background: #3b82f6;
+        }
+        .dark-mode-toggle::before {
+            content: '';
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 24px;
+            height: 24px;
+            background: white;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .dark-mode-toggle.active::before {
+            transform: translateX(30px);
+        }
+        
+        /* Multiple timing selection styles */
+        .timing-checkbox {
+            display: none;
+        }
+        .timing-label {
+            display: inline-block;
+            padding: 8px 16px;
+            margin: 4px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: white;
+            color: #6b7280;
+        }
+        .timing-checkbox:checked + .timing-label {
+            background: linear-gradient(135deg, #3b82f6, #06b6d4);
+            color: white;
+            border-color: #3b82f6;
+            transform: scale(1.05);
+        }
+        .timing-label:hover {
+            border-color: #3b82f6;
+            background: #f0f9ff;
+        }
+        .timing-checkbox:checked + .timing-label:hover {
+            background: linear-gradient(135deg, #2563eb, #0891b2);
+        }
+        
+        /* Comprehensive Dark Mode Styles */
+        .dark {
+            background: #0f172a;
+            color: #e2e8f0;
+        }
+        
+        /* Background colors */
+        .dark .bg-white { background: #1e293b !important; }
+        .dark .bg-gray-50 { background: #334155 !important; }
+        .dark .bg-gray-100 { background: #475569 !important; }
+        .dark .bg-gray-200 { background: #64748b !important; }
+        .dark .bg-blue-50 { background: rgba(59, 130, 246, 0.1) !important; }
+        .dark .bg-blue-100 { background: rgba(59, 130, 246, 0.2) !important; }
+        .dark .bg-green-50 { background: rgba(34, 197, 94, 0.1) !important; }
+        .dark .bg-green-100 { background: rgba(34, 197, 94, 0.2) !important; }
+        .dark .bg-yellow-50 { background: rgba(234, 179, 8, 0.1) !important; }
+        .dark .bg-yellow-100 { background: rgba(234, 179, 8, 0.2) !important; }
+        .dark .bg-red-50 { background: rgba(239, 68, 68, 0.1) !important; }
+        .dark .bg-red-100 { background: rgba(239, 68, 68, 0.2) !important; }
+        .dark .bg-orange-50 { background: rgba(249, 115, 22, 0.1) !important; }
+        .dark .bg-orange-100 { background: rgba(249, 115, 22, 0.2) !important; }
+        .dark .bg-purple-50 { background: rgba(168, 85, 247, 0.1) !important; }
+        .dark .bg-purple-100 { background: rgba(168, 85, 247, 0.2) !important; }
+        .dark .bg-teal-50 { background: rgba(20, 184, 166, 0.1) !important; }
+        .dark .bg-teal-100 { background: rgba(20, 184, 166, 0.2) !important; }
+        
+        /* Text colors */
+        .dark .text-gray-800 { color: #e2e8f0 !important; }
+        .dark .text-gray-700 { color: #cbd5e1 !important; }
+        .dark .text-gray-600 { color: #94a3b8 !important; }
+        .dark .text-gray-500 { color: #64748b !important; }
+        .dark .text-gray-400 { color: #475569 !important; }
+        
+        /* Border colors */
+        .dark .border-gray-200 { border-color: #475569 !important; }
+        .dark .border-gray-300 { border-color: #64748b !important; }
+        .dark .border-gray-100 { border-color: #334155 !important; }
+        
+        /* Shadows */
+        .dark .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.1) !important; }
+        .dark .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.1) !important; }
+        .dark .shadow-2xl { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4) !important; }
+        .dark .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.2) !important; }
+        
+        /* Hover states */
+        .dark .hover\:bg-gray-50:hover { background: #334155 !important; }
+        .dark .hover\:bg-blue-50:hover { background: rgba(59, 130, 246, 0.1) !important; }
+        .dark .hover\:bg-blue-200:hover { background: rgba(59, 130, 246, 0.3) !important; }
+        .dark .hover\:bg-red-200:hover { background: rgba(239, 68, 68, 0.3) !important; }
+        
+        /* Form elements */
+        .dark input, .dark select, .dark textarea {
+            background: #334155 !important;
+            border-color: #64748b !important;
+            color: #e2e8f0 !important;
+        }
+        .dark input:focus, .dark select:focus, .dark textarea:focus {
+            border-color: #3b82f6 !important;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+        }
+        .dark input::placeholder {
+            color: #94a3b8 !important;
+        }
+        .dark input:disabled {
+            background: #475569 !important;
+            color: #64748b !important;
+        }
+        
+        /* Timing labels in dark mode */
+        .dark .timing-label {
+            background: #334155 !important;
+            border-color: #64748b !important;
+            color: #e2e8f0 !important;
+        }
+        .dark .timing-label:hover {
+            border-color: #3b82f6 !important;
+            background: rgba(59, 130, 246, 0.1) !important;
+        }
+        .dark .timing-checkbox:checked + .timing-label {
+            background: linear-gradient(135deg, #3b82f6, #06b6d4) !important;
+            color: white !important;
+            border-color: #3b82f6 !important;
+        }
+        
+        /* Notification panel in dark mode */
+        .dark #notification-panel {
+            background: #1e293b !important;
+            border-color: #475569 !important;
+        }

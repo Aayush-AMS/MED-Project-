@@ -1,0 +1,109 @@
+                <!-- Profile Page -->
+                <div id="profile-page" class="page-content hidden">
+                    <div class="max-w-4xl mx-auto space-y-6">
+                        <!-- Profile Card -->
+                        <div class="bg-white rounded-xl shadow-lg p-8">
+                            <div class="flex items-center space-x-6 mb-8">
+                                <div class="relative">
+                                    <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-blue-200 shadow-lg">
+                                        <div class="w-full h-full bg-gradient-to-r from-blue-500 to-teal-500 flex items-center justify-center">
+                                            <i class="fas fa-user text-white text-2xl"></i>
+                                        </div>
+                                    </div>
+                                    <div class="absolute -bottom-2 -right-2 bg-green-500 w-8 h-8 rounded-full flex items-center justify-center border-4 border-white">
+                                        <i class="fas fa-check text-white text-xs"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-1">
+                                    <h2 class="text-2xl font-bold text-gray-800">Demo User</h2>
+                                    <p class="text-gray-600">demo@medicare.com</p>
+                                    <div class="flex items-center mt-2">
+                                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">
+                                            <i class="fas fa-envelope mr-1"></i>Email Account
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Profile Form -->
+                            <form class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                                            <i class="fas fa-user mr-2 text-blue-500"></i>Username
+                                        </label>
+                                        <input type="text" value="Demo User" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    </div>
+
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                                            <i class="fas fa-envelope mr-2 text-teal-500"></i>Email
+                                        </label>
+                                        <input type="email" value="demo@medicare.com" class="w-full px-4 py-3 border border-gray-300 rounded-lg bg-gray-50 cursor-not-allowed" disabled>
+                                    </div>
+                                </div>
+
+                                <!-- Password Change Section -->
+                                <div class="border-t border-gray-200 pt-6">
+                                    <h3 class="text-lg font-semibold text-gray-800 mb-4">
+                                        <i class="fas fa-lock mr-2 text-purple-500"></i>Change Password
+                                    </h3>
+                                    <div class="grid md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label class="block text-sm font-medium text-gray-700 mb-2">Current Password</label>
+                                            <input type="password" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Enter current password">
+                                        </div>
+                                        <div>
+                                            <label class="block text-sm font-medium text-gray-700 mb-2">New Password</label>
+                                            <input type="password" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Enter new password">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-teal-500 text-white py-3 px-6 rounded-lg hover:from-blue-600 hover:to-teal-600 transition-all transform hover:scale-105 font-medium">
+                                    <i class="fas fa-save mr-2"></i>Update Profile
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- User Stats -->
+                        <div class="bg-white rounded-xl shadow-lg p-6">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-6">
+                                <i class="fas fa-chart-bar mr-2 text-green-500"></i>Your Medicine Statistics
+                            </h3>
+                            <div class="grid md:grid-cols-4 gap-6">
+                                <div class="text-center p-4 bg-blue-50 rounded-xl">
+                                    <div class="bg-blue-100 p-3 rounded-full w-16 h-16 mx-auto mb-3 flex items-center justify-center">
+                                        <i class="fas fa-pills text-blue-600 text-xl"></i>
+                                    </div>
+                                    <p class="text-2xl font-bold text-blue-600">8</p>
+                                    <p class="text-sm text-gray-600">Total Medicines</p>
+                                </div>
+
+                                <div class="text-center p-4 bg-orange-50 rounded-xl">
+                                    <div class="bg-orange-100 p-3 rounded-full w-16 h-16 mx-auto mb-3 flex items-center justify-center">
+                                        <i class="fas fa-box text-orange-600 text-xl"></i>
+                                    </div>
+                                    <p class="text-2xl font-bold text-orange-600">2</p>
+                                    <p class="text-sm text-gray-600">Low Stock</p>
+                                </div>
+
+                                <div class="text-center p-4 bg-yellow-50 rounded-xl">
+                                    <div class="bg-yellow-100 p-3 rounded-full w-16 h-16 mx-auto mb-3 flex items-center justify-center">
+                                        <i class="fas fa-exclamation-triangle text-yellow-600 text-xl"></i>
+                                    </div>
+                                    <p class="text-2xl font-bold text-yellow-600">3</p>
+                                    <p class="text-sm text-gray-600">Expiring Soon</p>
+                                </div>
+
+                                <div class="text-center p-4 bg-red-50 rounded-xl">
+                                    <div class="bg-red-100 p-3 rounded-full w-16 h-16 mx-auto mb-3 flex items-center justify-center">
+                                        <i class="fas fa-times-circle text-red-600 text-xl"></i>
+                                    </div>
+                                    <p class="text-2xl font-bold text-red-600">1</p>
+                                    <p class="text-sm text-gray-600">Expired</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>

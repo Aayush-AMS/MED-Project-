@@ -1,0 +1,387 @@
+                <!-- Medicine List Page -->
+                <div id="medicines-page" class="page-content hidden">
+                    <div class="bg-white rounded-xl shadow-lg p-6">
+                        <div class="flex justify-between items-center mb-6">
+                            <h2 class="text-2xl font-bold text-gray-800">Medicine List</h2>
+                            <button id="add-medicine-btn" class="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-3 rounded-lg hover:from-blue-600 hover:to-teal-600 transition-all">
+                                <i class="fas fa-plus mr-2"></i>Add Medicine
+                            </button>
+                        </div>
+
+                        <div class="grid gap-4" id="all-medicines-list">
+                            <!-- Medicine 1: Aspirin -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-blue-500 to-teal-500 p-2 rounded-lg">
+                                                <i class="fas fa-pills text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Aspirin</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>500mg</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Morning, Evening</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span>15 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Dec 25, 2024</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-medium">🟡 Expiring Soon</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Medicine 2: Vitamin D -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-purple-500 to-pink-500 p-2 rounded-lg">
+                                                <i class="fas fa-capsules text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Vitamin D</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>1000 IU</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Morning, Night</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span class="text-yellow-600 font-semibold">2 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Jan 15, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-medium">🟢 Active</span>
+                                        <div class="bg-yellow-500 text-white px-3 py-1 rounded-bl-lg text-xs font-medium">
+                                            <i class="fas fa-exclamation-triangle mr-1"></i>Low Stock
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Medicine 3: Ibuprofen -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-red-500 to-orange-500 p-2 rounded-lg">
+                                                <i class="fas fa-tablets text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Ibuprofen</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>400mg</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Evening</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span class="text-red-600 font-semibold">0 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Dec 18, 2024</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-xs font-medium">🔴 Expired</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gray-400 text-white px-4 py-2 rounded-lg cursor-not-allowed text-sm font-medium" disabled>
+                                        <i class="fas fa-ban mr-2"></i>Expired
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Medicine 4: Calcium -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-green-500 to-emerald-500 p-2 rounded-lg">
+                                                <i class="fas fa-pills text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Calcium</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>600mg</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Night</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span>30 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Mar 10, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-medium">🟢 Active</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Medicine 5: Omega-3 -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-yellow-500 to-orange-500 p-2 rounded-lg">
+                                                <i class="fas fa-capsules text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Omega-3</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>1000mg</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Afternoon</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span class="text-yellow-600 font-semibold">5 capsules remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Feb 20, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-medium">🟢 Active</span>
+                                        <div class="bg-yellow-500 text-white px-3 py-1 rounded-bl-lg text-xs font-medium">
+                                            <i class="fas fa-exclamation-triangle mr-1"></i>Low Stock
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Medicine 6: Multivitamin -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-indigo-500 to-purple-500 p-2 rounded-lg">
+                                                <i class="fas fa-tablets text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Multivitamin</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>1 tablet</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Morning</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span>45 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Jun 30, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-medium">🟢 Active</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Medicine 7: Magnesium -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-teal-500 to-cyan-500 p-2 rounded-lg">
+                                                <i class="fas fa-pills text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Magnesium</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>400mg</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Evening, Night</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span>20 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Apr 15, 2025</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-medium">🟢 Active</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Medicine 8: Zinc -->
+                            <div class="bg-white rounded-xl shadow-lg p-6 border border-gray-100 card-hover">
+                                <div class="flex justify-between items-start mb-4">
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <div class="bg-gradient-to-r from-gray-500 to-slate-500 p-2 rounded-lg">
+                                                <i class="fas fa-capsules text-white text-sm"></i>
+                                            </div>
+                                            <h4 class="font-bold text-gray-800 text-lg">Zinc</h4>
+                                        </div>
+                                        <div class="space-y-2">
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-prescription-bottle mr-2 text-teal-500 w-4"></i>
+                                                <span>15mg</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-clock mr-2 text-purple-500 w-4"></i>
+                                                <span>Morning, Afternoon</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-sort-numeric-up mr-2 text-green-500 w-4"></i>
+                                                <span>8 tablets remaining</span>
+                                            </div>
+                                            <div class="flex items-center text-sm text-gray-600">
+                                                <i class="fas fa-calendar mr-2 text-red-500 w-4"></i>
+                                                <span>Expires: Dec 30, 2024</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end space-y-2">
+                                        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-xs font-medium">🟡 Expiring Soon</span>
+                                    </div>
+                                </div>
+                                <div class="flex flex-wrap gap-2 mt-4">
+                                    <button class="flex-1 bg-gradient-to-r from-green-500 to-emerald-500 text-white px-4 py-2 rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all transform hover:scale-105 text-sm font-medium">
+                                        <i class="fas fa-pills mr-2"></i>Take Dose
+                                    </button>
+                                    <button class="bg-blue-100 text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-200 transition-colors text-sm" title="Edit Medicine">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="bg-red-100 text-red-600 px-3 py-2 rounded-lg hover:bg-red-200 transition-colors text-sm" title="Delete Medicine">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
